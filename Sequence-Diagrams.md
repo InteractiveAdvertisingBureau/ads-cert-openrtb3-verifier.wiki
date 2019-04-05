@@ -3,5 +3,6 @@ This section shows the non-cache and cache flows through various sequence diagra
 # Non-cache
 
 # Guava Cache
+![Guava Cache Sequence Diagram](https://github.com/media-net/ads-cert-openrtb3-verifier/raw/master/openrtb-ads-cert-verification/ads-cert-guava.png)
 
 # JSR 107 Cache
